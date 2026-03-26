@@ -1,0 +1,33 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data files
+*.parquet
+*.csv
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# Notebook artifacts (generated from private data)
+notebooks/cache/
+notebooks/*.png
+
+# Poetry lock (cross-platform wheel hashes conflict)
+poetry.lock
+
+# Local Claude settings
+.claude/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

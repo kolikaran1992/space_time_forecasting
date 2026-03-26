@@ -1,0 +1,8 @@
+[default]
+now_iso = "@jinja {{this._get_now_iso(this.tz)}}"
+start_ts = "@jinja {{this._get_start_ts(this.tz)}}"
+tz = "Asia/Kolkata"
+logger_name = "space_time_forecasting"
+base_data_path = "@jinja {{this.home_dir}}/Data/SPACE_TIME_FORECASTING"
+loki_log_path = "@jinja {{this.base_data_path}}/logs/loki_space_time_forecasting.log"
+processed_data_path = "@jinja {{this.base_data_path}}/processed"
